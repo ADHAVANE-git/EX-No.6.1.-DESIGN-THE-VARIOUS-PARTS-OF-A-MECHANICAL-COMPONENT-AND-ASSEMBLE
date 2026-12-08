@@ -64,7 +64,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 
 ## OUTPUT:
 
-<img width="1528" height="1029" alt="WhatsApp Image 2026-12-09 at 12 56 46 AM (1)" src="https://github.com/user-attachments/assets/312c4570-b7cc-4767-9cb4-d05aa34a9830" />
+<img width="1568" height="1003" alt="WhatsApp Image 2026-12-09 at 1 37 37 AM" src="https://github.com/user-attachments/assets/9d1cf505-5443-4894-a6c1-81e5dd45ba2f" />
 
 
 ## RESULT:
